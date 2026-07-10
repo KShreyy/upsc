@@ -1,0 +1,164 @@
+{
+  "Polity": {
+    "icon": "🏛️",
+    "resources": [
+      {"name": "M. Laxmikanth – Indian Polity (7th ed.)", "type": "Book", "note": "The single most important book for Prelims Polity. Read 3+ times."},
+      {"name": "NCERT Class 11 – Indian Constitution at Work", "type": "NCERT", "note": "Foundation read before Laxmikanth."},
+      {"name": "PRS Legislative Research (prsindia.org)", "type": "Website", "note": "Track recent bills, acts and amendments."},
+      {"name": "PIB (pib.gov.in)", "type": "Website", "note": "Government schemes and constitutional-body news."}
+    ],
+    "topics": [
+      "Historical background & making of the Constitution",
+      "Preamble, salient features, basic structure",
+      "Fundamental Rights (Art. 12–35)",
+      "DPSP & Fundamental Duties",
+      "Union Executive: President, VP, PM, CoM",
+      "Parliament: structure, sessions, bills, budget, committees",
+      "Judiciary: SC, HC, subordinate courts, PIL",
+      "State Executive & State Legislature",
+      "Federalism, Centre–State & Inter-State relations",
+      "Emergency provisions",
+      "Local government: 73rd & 74th Amendments",
+      "Constitutional bodies (EC, UPSC, CAG, AG, Finance Commission)",
+      "Non-constitutional bodies (NITI, NHRC, CBI, CVC, Lokpal)",
+      "Elections, RPA & anti-defection",
+      "Amendments & important cases (Kesavananda, Minerva Mills etc.)"
+    ]
+  },
+  "History": {
+    "icon": "📜",
+    "resources": [
+      {"name": "Spectrum – A Brief History of Modern India", "type": "Book", "note": "Core book for Modern History. Highest PYQ yield."},
+      {"name": "NCERT Themes in Indian History (I, II, III)", "type": "NCERT", "note": "Ancient + Medieval coverage."},
+      {"name": "Nitin Singhania – Indian Art & Culture", "type": "Book", "note": "Selective reading: architecture, dance, music, paintings, literature."},
+      {"name": "Old NCERT (RS Sharma – Ancient, Satish Chandra – Medieval)", "type": "NCERT", "note": "Optional but excellent for Ancient/Medieval."}
+    ],
+    "topics": [
+      "Prehistoric & Indus Valley Civilisation",
+      "Vedic age, Mahajanapadas, Jainism & Buddhism",
+      "Mauryan empire & Ashoka",
+      "Post-Mauryan & Gupta age",
+      "South India: Sangam, Chola, Chalukya, Pallava",
+      "Delhi Sultanate",
+      "Mughal empire & Marathas",
+      "Bhakti & Sufi movements",
+      "Advent of Europeans & British conquest",
+      "Revolt of 1857 & socio-religious reforms",
+      "INC: Moderates, Extremists, Swadeshi",
+      "Gandhian era: NCM, CDM, QIM",
+      "Revolutionary movements & INA",
+      "Constitutional developments (1773–1947) & independence",
+      "Art & Culture: architecture, dance, music, literature, festivals"
+    ]
+  },
+  "Geography": {
+    "icon": "🌍",
+    "resources": [
+      {"name": "NCERT Class 11 – Fundamentals of Physical Geography", "type": "NCERT", "note": "Most important geography book for Prelims."},
+      {"name": "NCERT Class 9–12 Geography (all)", "type": "NCERT", "note": "India: Physical Environment, People & Economy especially."},
+      {"name": "G.C. Leong – Certificate Physical & Human Geography", "type": "Book", "note": "Climatology & landforms chapters."},
+      {"name": "Oxford/Orient BlackSwan School Atlas", "type": "Atlas", "note": "Map practice daily: rivers, parks, passes, places in news."}
+    ],
+    "topics": [
+      "Geomorphology: earth interior, plate tectonics, landforms",
+      "Climatology: atmosphere, winds, cyclones, monsoon",
+      "Oceanography: currents, tides, El Niño/La Niña",
+      "Soils & natural vegetation of India",
+      "Indian physiography: mountains, plateaus, plains, coasts",
+      "Indian river systems & drainage",
+      "Indian climate & seasons",
+      "Agriculture: crops, cropping patterns, irrigation",
+      "Minerals, energy & industrial regions",
+      "Population, migration & urbanisation",
+      "World physical geography & continents",
+      "Places in news & map work"
+    ]
+  },
+  "Economy": {
+    "icon": "💰",
+    "resources": [
+      {"name": "NCERT Class 11 & 12 – Indian Economic Development / Macroeconomics", "type": "NCERT", "note": "Foundation concepts."},
+      {"name": "Indian Economy – Ramesh Singh (selective) or any one standard book", "type": "Book", "note": "Reference for concepts, don't over-read."},
+      {"name": "Economic Survey (summary) & Union Budget", "type": "Document", "note": "Read a good summary before exam."},
+      {"name": "RBI website / PIB for schemes", "type": "Website", "note": "Monetary policy, banking & scheme updates."}
+    ],
+    "topics": [
+      "National income: GDP, GNP, deflator, methods",
+      "Money & banking: RBI, monetary policy, money supply",
+      "Inflation: types, indices (CPI/WPI), effects",
+      "Fiscal policy: budget, deficits, FRBM, taxation & GST",
+      "Financial markets: SEBI, shares, bonds, derivatives",
+      "External sector: BoP, FDI/FPI, exchange rate, convertibility",
+      "International institutions: IMF, World Bank, WTO",
+      "Poverty, unemployment & inclusive growth",
+      "Agriculture: MSP, PDS, subsidies, reforms",
+      "Industry & infrastructure policies",
+      "Government schemes (flagship)",
+      "Economic Survey & Budget highlights"
+    ]
+  },
+  "Environment": {
+    "icon": "🌱",
+    "resources": [
+      {"name": "Shankar IAS – Environment", "type": "Book", "note": "Standard book; ecology + biodiversity + climate chapters critical."},
+      {"name": "NCERT Biology Class 12 (last 4 chapters)", "type": "NCERT", "note": "Ecology fundamentals."},
+      {"name": "MoEFCC / Down To Earth", "type": "Website", "note": "Current environment news, COP summits, reports."},
+      {"name": "ENVIS / Wikipedia lists", "type": "Website", "note": "National parks, tiger reserves, Ramsar sites, biosphere reserves."}
+    ],
+    "topics": [
+      "Ecology basics: ecosystem, food chain, biogeochemical cycles",
+      "Terrestrial & aquatic ecosystems, wetlands",
+      "Biodiversity: hotspots, in-situ/ex-situ conservation",
+      "Protected areas: NP, WLS, biosphere & tiger reserves, Ramsar",
+      "Endangered species & IUCN Red List",
+      "Environmental legislation (EPA, WPA, FCA, CRZ)",
+      "Pollution: air, water, soil, noise, e-waste",
+      "Climate change: UNFCCC, COP, Paris Agreement, IPCC",
+      "International conventions (CBD, CITES, Basel, Ramsar etc.)",
+      "Institutions: NGT, CPCB, NBWL, WII",
+      "Renewable energy & sustainable development"
+    ]
+  },
+  "Science & Tech": {
+    "icon": "🔬",
+    "resources": [
+      {"name": "NCERT Science Class 6–10", "type": "NCERT", "note": "Basics only; selective reading."},
+      {"name": "Current affairs S&T compilations (any institute)", "type": "Compilation", "note": "Most S&T questions are current-affairs driven."},
+      {"name": "ISRO / DRDO / DBT websites & PIB S&T", "type": "Website", "note": "Missions, defence tech, biotech news."},
+      {"name": "The Hindu – Science page (weekly)", "type": "Newspaper", "note": "Emerging tech: AI, quantum, gene editing, vaccines."}
+    ],
+    "topics": [
+      "Space technology: ISRO missions, orbits, launch vehicles",
+      "Defence technology: missiles, submarines, aircraft",
+      "Biotechnology: DNA/RNA, gene editing, GM crops, vaccines",
+      "IT & emerging tech: AI, blockchain, 5G/6G, quantum computing",
+      "Nanotechnology & materials",
+      "Nuclear technology & energy",
+      "Health & diseases: viruses, bacteria, immunity",
+      "Basic physics & chemistry in daily life",
+      "Recent Nobel prizes & scientific developments",
+      "Intellectual property rights"
+    ]
+  },
+  "Current Affairs": {
+    "icon": "📰",
+    "resources": [
+      {"name": "The Hindu / Indian Express (daily)", "type": "Newspaper", "note": "45–60 min daily. Focus: polity, economy, environment, S&T, IR."},
+      {"name": "Monthly CA magazine (any one institute)", "type": "Compilation", "note": "Revise monthly; consistency > source."},
+      {"name": "PIB & PRS weekly roundups", "type": "Website", "note": "Schemes, bills, indices, reports."},
+      {"name": "Yojana / Kurukshetra (selective)", "type": "Magazine", "note": "Optional; government perspective on issues."}
+    ],
+    "topics": [
+      "National polity & governance news (12 months)",
+      "Government schemes launched/updated",
+      "Economy: RBI decisions, budget, indices, reports",
+      "International relations & summits",
+      "Environment: COP outcomes, species & parks in news",
+      "Science & tech: missions, discoveries",
+      "Awards, persons, sports & books in news",
+      "Reports & indices (HDI, GHI, WEF, NITI reports)",
+      "Places in news (India & world map)",
+      "Defence exercises & agreements"
+    ]
+  }
+}
